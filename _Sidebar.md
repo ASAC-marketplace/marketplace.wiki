@@ -2,7 +2,7 @@
 <h1> Planning </h1>
 <ul>
 <li><a href="https://naver.com">🛠️ Skill spec</ax/li> 
-<li><a href="https://naver.com">💻 Usecase</a>/li>
+<li><a href="https://naver.com">💻 Usecase</a></li>
 </ul>
 <h1> Agile Process </h1>
 <details>
