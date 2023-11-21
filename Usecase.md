@@ -1,3 +1,7 @@
+## UML
+
+![UML_수정](https://github.com/ASAC-marketplace/marketplace/assets/78731810/666b701c-1a51-474c-9358-42c09954c433)
+
 
 ### **로그인**
 
