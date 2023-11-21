@@ -1,14 +1,14 @@
 <h1><a href="https://github.com/ASAC-marketplace/marketplace/wiki">🏡 Home</h1>
-<h1>📝 Planning </h1>
+<h1>Planning </h1>
 <ul>
 <li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/SkillSpec">🛠️ Skill spec</ax/li> 
 <li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/Usecase">💻 Usecase</a></li>
 <li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/ERD">💽 ERD</a></li>
 </ul>
 
-<h1>🧞‍♂️ Rules </h1>
+<h1>Rules </h1>
 <ul>
-<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/commit-convention">Commit Convention</ax/li> 
+<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/commit-convention">🧞‍♂️ Commit Convention</ax/li> 
 
 </ul>
 
