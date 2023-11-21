@@ -10,7 +10,7 @@
 👩‍👩‍👦‍👦 Scrum
 </summary>
 <ul>
-<li>a href="https://naver.com">231121</a></li>
+<li><a href="https://naver.com">231121</a></li>
 </ul>
 </details>
 <details>
@@ -18,6 +18,6 @@
 👨‍👨‍👧‍👧 회고
 </summary>
 <ul>
-<li>a href="https://naver.com">231121</a></li>
+<li><a href="https://naver.com">231121</a></li>
 </ul>
 </details>
