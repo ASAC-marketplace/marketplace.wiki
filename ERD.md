@@ -11,3 +11,4 @@
     - 배송 - 배송id, 배송 상태, 회원정보, 주문(상품들)
 
 마무리 후 추가 예정~!
+![erd](https://github.com/ASAC-marketplace/marketplace/assets/78731810/02980013-b2d8-40c3-8906-3e2755232b88)
