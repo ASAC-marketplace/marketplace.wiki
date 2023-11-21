@@ -17,8 +17,6 @@
         3. 이미 카카오로 연동되어있는 경우
             1. 유효성 검사 팝업
             
-            ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ddf78827-42af-43b7-a69e-15559bce6dbf/3963d5b5-6594-4091-85ed-0b9acacfe9a2/Untitled.png)
-            
 
 **1.2 카카오 소셜 로그인**
 
