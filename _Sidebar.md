@@ -5,6 +5,13 @@
 <li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/Usecase">💻 Usecase</a></li>
 <li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/ERD">💽 ERD</a></li>
 </ul>
+
+<h1> Rules </h1>
+<ul>
+<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/SkillSpec">🧞‍♂️ Commit Convention</ax/li> 
+
+</ul>
+
 <h1> Scrum </h1>
 <details>
 <summary>
