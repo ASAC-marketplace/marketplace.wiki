@@ -10,7 +10,7 @@
 👩‍👩‍👦‍👦 Daily Scrum
 </summary>
 <ul>
-<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/2023.11.21">2023.11.21</a></li>
+<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/2023.11.21-scrum">2023.11.21</a></li>
 </ul>
 </details>
 <details>
