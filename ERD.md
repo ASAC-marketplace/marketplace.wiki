@@ -12,4 +12,4 @@
 
 마무리 후 추가 예정~!
 ![제목 없는 다이어그램 drawio](https://github.com/ASAC-marketplace/marketplace/assets/111480377/249014dc-ffc4-4797-986d-02d232708418)
-[제목 없는 다이어그램.drawio.pdf](https://github.com/ASAC-marketplace/marketplace/files/13433803/drawio.pdf)
+[erd.pdf](https://github.com/ASAC-marketplace/marketplace/files/13433811/erd.pdf)
