@@ -11,4 +11,5 @@
     - 배송 - 배송id, 배송 상태, 회원정보, 주문(상품들)
 
 마무리 후 추가 예정~!
-![erd](https://github.com/ASAC-marketplace/marketplace/assets/78731810/02980013-b2d8-40c3-8906-3e2755232b88)
+![제목 없는 다이어그램 drawio](https://github.com/ASAC-marketplace/marketplace/assets/111480377/249014dc-ffc4-4797-986d-02d232708418)
+[제목 없는 다이어그램.drawio.pdf](https://github.com/ASAC-marketplace/marketplace/files/13433803/drawio.pdf)
