@@ -9,7 +9,7 @@
 <h1>Rules </h1>
 <ul>
 <li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/commit-convention">🧞‍♂️ Commit Convention</ax/li> 
-<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/commit-convention">🧞‍♂️ Issue Template</ax/li> 
+<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/issue-template">🧞‍♂️ Issue Template</ax/li> 
 
 </ul>
 
