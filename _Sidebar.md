@@ -10,7 +10,7 @@
 <ul>
 <li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/commit-convention">🧞‍♂️ Commit Convention</ax/li> 
 <li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/issue-template">🧞‍♂️ Issue Template</ax/li> 
-<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/issue-template">🧞‍♂️ DevLog Template</ax/li> 
+<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/DevLog-template">🧞‍♂️ DevLog Template</ax/li> 
 
 
 </ul>
