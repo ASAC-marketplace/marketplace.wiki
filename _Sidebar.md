@@ -8,9 +8,12 @@
 
 <h1>Rules </h1>
 <ul>
-<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/commit-convention">🧞‍♂️ Commit Convention</ax/li> 
-<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/issue-template">🧞‍♂️ Issue Template</ax/li> 
-<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/DevLog-template">🧞‍♂️ DevLog Template</ax/li> 
+<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/commit-convention">🧞‍♂️ Commit Convention</a></li> 
+<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/issue-template">🧞‍♂️ Issue Template</a></li> 
+<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/DevLog-template">🧞‍♂️ DevLog Template</a></li> 
+<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/PR-template">🧞‍♂️ PR Template</a></li> 
+<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/Branch-Rules">🧞‍♂️Branch-Rules</a></li> 
+
 
 
 </ul>
