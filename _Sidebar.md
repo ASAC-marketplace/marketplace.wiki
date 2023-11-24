@@ -12,7 +12,7 @@
 <li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/issue-template">🧞‍♂️ Issue Template</a></li> 
 <li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/DevLog-template">🧞‍♂️ DevLog Template</a></li> 
 <li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/PR-template">🧞‍♂️ PR Template</a></li> 
-<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/Branch-Rules">🧞‍♂️Branch-Rules</a></li> 
+<li><a href="https://github.com/ASAC-marketplace/marketplace/wiki/Branch-Rules">🧞‍♂️ Branch-Rules</a></li> 
 
 
 
