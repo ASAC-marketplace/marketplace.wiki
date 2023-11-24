@@ -1,6 +1,6 @@
 ## (제목)
 - 제목은 다음과 같이 작성한다.
-ex)[feat]~, [design]~, [fix]~,[refactor]~
+  - ex)[feat]..,[design]..,[fix]..,[refactor]..
 
 ### PR 타입
 
